@@ -1,0 +1,31 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Dotnet Watch (Creative)",
+            "type": "coreclr",
+            "request": "launch",
+            "program": "dotnet",
+            "args": [
+                "watch",
+                "--verbose",
+                "--project",
+                "Launcher/Launcher.csproj",
+                "--addModPath",
+                "${workspaceFolder}/BleedTime/bin/Debug/Mods",
+                "-pcreativebuilding",
+                "-oBleedTimeTestWorld",
+            ],
+            "internalConsoleOptions": "openOnSessionStart",
+            "justMyCode": false
+        },
+        {
+            "name": ".NET Core Attach",
+            "type": "coreclr",
+            "request": "attach",
+            "processId": "${command:pickProcess}",
+            "justMyCode": false,
+            "requireExactSource": false,
+        }
+    ]
+}

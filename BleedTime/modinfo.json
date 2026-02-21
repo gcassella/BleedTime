@@ -1,0 +1,14 @@
+{
+    "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+    "type": "Code",
+    "modid": "bleedtime",
+    "name": "BleedTime",
+    "authors": [
+        "Shantari"
+    ],
+    "description": "It's time to bleed.",
+    "version": "1.0.0",
+    "dependencies": {
+        "game": "1.21.0"
+    }
+}
